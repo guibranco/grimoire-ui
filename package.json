@@ -20,7 +20,7 @@
     "@google/genai": "^3.7.0",
     "@hookform/resolvers": "^7.0.12",
     "@tailwindcss/vite": "^4.3.5",
-    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-query": "^5.108.6",
     "@vitejs/plugin-react": "^6.3.1",
     "axios": "^1.22.0",
     "class-variance-authority": "^0.7.1",
