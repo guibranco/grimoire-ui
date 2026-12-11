@@ -17,7 +17,7 @@
   "dependencies": {
     "@base-ui/react": "^1.9.0",
     "@fontsource-variable/geist": "^5.3.1",
-    "@google/genai": "^3.8.0",
+    "@google/genai": "^3.9.0",
     "@hookform/resolvers": "^7.0.13",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-query": "^5.108.7",
