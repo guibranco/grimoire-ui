@@ -31,7 +31,7 @@
     "lucide-react": "^1.91.0",
     "motion": "^15.0.1",
     "react": "^19.3.1",
-    "react-day-picker": "^10.0.2",
+    "react-day-picker": "^10.0.3",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.93.0",
     "react-hot-toast": "^2.6.1",
