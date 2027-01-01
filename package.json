@@ -18,7 +18,7 @@
     "@base-ui/react": "^1.10.0",
     "@fontsource-variable/geist": "^6.0.2",
     "@google/genai": "^3.12.0",
-    "@hookform/resolvers": "^7.0.36",
+    "@hookform/resolvers": "^7.1.2",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-query": "^5.109.0",
     "@vitejs/plugin-react": "^6.4.0",
